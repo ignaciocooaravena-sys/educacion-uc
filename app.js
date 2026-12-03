@@ -188,17 +188,17 @@ function ruta(){
   try{sessionStorage.setItem('dentro',vistaActual?'1':'0');}catch(e){}
   if(p[0]==='juegos' && window.JUEGOS){
     vistaActual='juegos';
-    document.title='Juegos para la memoria · Educación UC';
+    document.title='Juegos para la memoria · Educación Prehabilitación';
     window.JUEGOS.mostrar(app,p.slice(1));
     window.scrollTo(0,0);
   } else if(p[0]==='m' && mat(p[1])){
     var m=mat(p[1]);
     vistaActual='m';
-    document.title=m.title+' · Educación UC';
+    document.title=m.title+' · Educación Prehabilitación';
     if(m.id==='recordatorios') recordatorios(m); else visor(m);
   } else {
     vistaActual='inicio';
-    document.title='Educación al Paciente UC Christus';
+    document.title='Educación Prehabilitación';
     inicio();
   }
 }
